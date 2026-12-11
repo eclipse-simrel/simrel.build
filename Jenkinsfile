@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   tools {
-    jdk 'temurin-jdk21-latest'
+    jdk 'temurin-jdk25-latest'
     maven 'apache-maven-latest'
   }
 
@@ -85,6 +85,7 @@ PROMOTE=${env.PROMOTE}
                 -Dtycho.pgp.signer.bc.secretKeys="${KEYRING}" \
                 -Pbuild \
                 ${PGP_MVN_ARGUMENTS} \
+                -Dsimrel.aggregator.repo.url.relative="${CBI_TYPE}" \
                 clean \
                 verify
                '''
@@ -95,6 +96,7 @@ PROMOTE=${env.PROMOTE}
              mvn \
               -Pvalidate \
               -Pbuild \
+              -Dsimrel.aggregator.repo.url.relative="${CBI_TYPE}" \
               clean \
               test
              '''
