@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <aggregator:Contribution xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:aggregator="http://www.eclipse.org/cbi/p2repo/2011/aggregator/1.1.0" label="Linux Tools">
-  <repositories location="https://download.eclipse.org/linuxtools/update-2026-12-rc2" description="Linux Tools Updates">
+  <repositories location="https://download.eclipse.org/linuxtools/update-8.25.0" description="Linux Tools Updates">
     <features name="org.eclipse.linuxtools.cdt.libhover.devhelp.feature.feature.group" versionRange="[8.25.0.202612011959,8.25.1)">
       <categories href="simrel.aggr#//@customCategories[identifier='Programming%20Languages']"/>
     </features>
@@ -41,7 +41,7 @@
     <features name="org.eclipse.linuxtools.changelog.java.feature.group" versionRange="[8.25.0.202612011959,8.25.1)"/>
     <features name="org.eclipse.linuxtools.dataviewers.feature.feature.group" versionRange="[8.25.0.202612011959,8.25.1)"/>
   </repositories>
-  <repositories location="https://download.eclipse.org/linuxtools/update-2026-12-docker-rc2" description="Linux Tools Docker Support Updates">
+  <repositories location="https://download.eclipse.org/linuxtools/update-docker-5.25.0" description="Linux Tools Docker Support Updates">
     <features name="org.eclipse.linuxtools.docker.feature.feature.group" versionRange="[5.25.0.202612011959,5.25.1)">
       <categories href="simrel.aggr#//@customCategories[identifier='General%20Purpose%20Tools']"/>
     </features>
