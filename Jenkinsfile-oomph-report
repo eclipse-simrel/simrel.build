@@ -14,7 +14,7 @@ pipeline {
     timeout(time: 30, unit: 'MINUTES')
   }
   tools {
-    jdk 'temurin-jdk21-latest'
+    jdk 'temurin-jdk25-latest'
   }
   environment {
     TARGET_DIR = "archive"
